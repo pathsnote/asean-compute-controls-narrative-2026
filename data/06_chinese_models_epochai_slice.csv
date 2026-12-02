@@ -1,0 +1,23 @@
+family,model,org,date,training_flop,params
+DeepSeek,DeepSeek V4.1 Flash,DeepSeek,2026-09-09,4.32e+24,552000000000.0
+DeepSeek,Kimi K3,Moonshot,2026-07-16,2.0001e+25,2800000000000.0
+DeepSeek,DeepSeek-V4-Pro,DeepSeek,2026-04-24,9.702e+24,1600000000000.0
+DeepSeek,DeepSeek-V4-Flash,DeepSeek,2026-04-24,2.496e+24,284000000000.0
+DeepSeek,DeepSeekMath-V2,DeepSeek,2025-11-27,,685000000000.0
+DeepSeek,Ling-1T,Ant Group,2025-10-10,6.000001e+24,1000000000000.0
+DeepSeek,GLM-4.6,"Z.ai (Zhipu AI),Tsinghua University",2025-09-30,4.42e+24,357000000000.0
+DeepSeek,MindLink-72B,Kunlun Inc.,2025-08-01,,72000000000.0
+Qwen,Qwen3.8-2.4T-A95B,Alibaba,2026-08-08,,2400000000000.0
+Qwen,Qwen 3.8 Max,Alibaba,2026-07-19,,2400000000000.0
+Qwen,Qwen3.7-Plus,Alibaba,2026-06-03,,
+Qwen,Qwen 3.6 Plus,Alibaba,2026-04-01,,
+Qwen,Qwen3.5-Omni-Plus,Alibaba,2026-03-29,,
+Qwen,Qwen3.5-Omni-Flash,Alibaba,2026-03-29,,
+Qwen,Qwen3.5-122B-A10B,Alibaba,2026-02-24,,122000000000.0
+Qwen,Qwen3.5-35B-A3B,Alibaba,2026-02-24,,35000000000.0
+Huawei,GLM-5,Z.ai (Zhipu AI),2026-02-12,6.84e+24,744000000000.0
+Huawei,Pangu Ultra,Huawei,2025-04-10,1.0692e+25,135000000000.0
+Huawei,Pangu-Weather,Huawei,2023-07-05,3.98e+22,256000000.0
+Huawei,PanGu-Σ,Huawei Noah's Ark Lab,2023-03-20,4.67e+23,1085000000000.0
+Huawei,ERNIE 3.0 Titan,"Baidu,Peng Cheng Laboratory",2021-12-23,1.0421e+24,260000000000.0
+Huawei,genCNN + dyn eval,"Chinese Academy of Sciences,Huawei Noah's Ark Lab,Dublin City University",2015-03-17,3.4153451e+16,8000000.0

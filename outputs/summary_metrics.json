@@ -1,0 +1,45 @@
+{
+  "as_of_date": "2026-12-02",
+  "corpus_total_docs": 34,
+  "corpus_e1_count": 23,
+  "corpus_e2_count": 11,
+  "enterprises_benchmarked": 10,
+  "camp_securitization_means": {
+    "US": 2.6,
+    "CN_Public": 1.5,
+    "CN_State": 1.4,
+    "Enterprise": 1.4,
+    "ASEAN": 1.14
+  },
+  "trilateral_backfire_avg_gap_cn_to_asean": -62.0,
+  "trilateral_backfire_avg_gap_cn_to_us": -70.0,
+  "trilateral_trust_avg_gain_cn_to_asean": 30.5,
+  "owid_2024_electricity_twh": {
+    "china_total": 10086.88,
+    "china_low_carbon": 3849.68,
+    "china_renewables": 3398.83,
+    "us_total": 4391.02,
+    "asean4_total": 828.79,
+    "asean4_low_carbon": 140.11,
+    "china_to_asean4_ratio": 12.17,
+    "china_renewables_to_asean4_total_ratio": 4.1
+  },
+  "p1_compute_hotsearch_by_year": {
+    "2021": 2,
+    "2022": 11,
+    "2023": 36,
+    "2024": 25,
+    "2025": 54,
+    "2026": 144
+  },
+  "p1_compute_growth_2021_to_2026_x": 72.0,
+  "p2_unique_bis_el_entities": {
+    "singapore_slice": 19,
+    "malaysia_slice": 3
+  },
+  "epochai_notable_counts_in_slice": {
+    "DeepSeek": 8,
+    "Qwen": 8,
+    "Huawei": 6
+  }
+}
